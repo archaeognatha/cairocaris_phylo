@@ -1,0 +1,32 @@
+################################################################################
+#
+# RevBayes Example: Inferring a Phylogeny of Fossil Echinoderms Using the Mk Model
+#
+# This file: Specifies the tree model  ...
+#
+# authors:  April M. Wright, Michael J. Landis, Sebastian Höhna
+#
+################################################################################
+
+# get branch lengths from a dirichlet
+rel_br_len ~ dnDirichlet(rep(1, num_branches))
+# add moves on the br lengths
+moves.append( mvBetaSimplex(rel_br_len, weight= num_branches) )
+
+# prior on the tree length
+tree_length ~ dnExp(0.1)
+moves.append( mvScale(tree_length, weight = 5))
+
+# get the absolute branch lengths
+br_len := rel_br_len * tree_length
+
+# get a prior on the topology
+topology ~ dnUniformTopology(taxa)
+
+#add moves on the topology
+moves.append( mvNNI(topology, weight=num_branches/2.0) )
+moves.append( mvSPR(topology, weight=num_branches/10.0) )
+
+# assemble a topology with branch lengths
+phylogeny := fnTreeAssembly(topology, br_len)
+
