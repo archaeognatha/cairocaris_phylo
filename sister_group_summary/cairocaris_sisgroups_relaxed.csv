@@ -1,0 +1,11 @@
+,as.character.these_clades.,Freq
+1,"c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.5554
+2,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.175
+3,"c(""Cairocaris_triremis"", ""Lepidocaris_rhyniensis"")",0.0838
+4,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",0.0794
+5,"c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0334
+6,"c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0314
+7,"c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0248
+8,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"")",0.0124
+9,"c(""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.0042
+10,"c(""Cairocaris_triremis"", ""Castracollis_wilsonae"")",2.00E-04

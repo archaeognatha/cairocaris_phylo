@@ -1,0 +1,43 @@
+setwd("Dropbox/Work/Devonian terr ecosystems/shrimp_description/ShrimpPhyloAnalysis")
+# read the data
+morpho <- readDiscreteCharacterData("data/shrimp_matrix_v8_trimmed.nex")
+extra = "_v8_SkaraMxpd_b"
+
+num_taxa <- morpho.size()
+num_branches <- 2 * num_taxa - 3
+taxa <- morpho.names()
+
+# vector containing MCMC moves used to propose new states
+moves = VectorMoves()
+
+# calling the script with the tree model
+source("scripts/mk_model_tree.Rev")
+
+# character evolution model
+source("scripts/mk_model_gamma.Rev")
+
+# create workspace model variable with fully specified model DAG:
+mymodel = model(phylogeny)
+
+# specify monitors and output file names:
+monitors = VectorMonitors()
+monitors.append( mnModel(filename="output/simple/mk_gamma" + extra + ".log", printgen=10))
+monitors.append( mnFile(filename="output/simple/mk_gamma" + extra + ".trees", printgen=10, phylogeny))
+monitors.append( mnScreen(printgen=100))
+monitors.append( mnStochasticVariable(filename="output/simple/mk_gamma" + extra + "_posterior.var",printgen=10) ) #for simulating datasets with model later
+
+# create workspace variable defining our MCMC run
+mymcmc = mcmc(mymodel, monitors, moves, nruns=1, combine="none")
+
+# execute analysis with 50,000 cycles:
+mymcmc.burnin( generations = 400, tuningInterval = 10)
+mymcmc.run(generations=60000)
+
+# Read in tree traces
+tree_trace = readTreeTrace("output/simple/mk_gamma"+ extra + ".trees", burnin=0.25)
+
+# save majority-rule consensus trees for both runs:
+mapTree(trace=tree_trace, file="output/simple/mapTree" + extra + ".tree")
+mccTree(trace=tree_trace, file="output/simple/mccTree" + extra + ".tree")
+
+#q() # closes RevBayes when the Markov chain has terminated

@@ -1,0 +1,23 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=12;
+	Taxlabels
+		Almatium_gusevi
+		Branchinecta_brushii
+		Castracollis_wilsonae
+		Cyclestheria_hislopi
+		Daphnia_magna
+		Eubranchipus_grubii
+		Eulimnadia_texana
+		Hutchinsoniella_macracantha
+		Lepidocaris_rhyniensis
+		Lynceus_brachyurus
+		Rehbachiella_kinnekullensis
+		Triops_cancriformis
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R]((((((Cyclestheria_hislopi[&index=9,age_95%_HPD={0.132384,1.96101}]:-0.003490,Daphnia_magna[&index=10,age_95%_HPD={0.1171,1.9311}]:0.015557)[&index=13,posterior=0.899378,age_95%_HPD={0.140214,1.94229}]:0.018451,Eulimnadia_texana[&index=8,age_95%_HPD={0.148293,2.02472}]:-0.019050)[&index=14,posterior=0.480149,age_95%_HPD={0.178998,1.96019}]:0.038646,Lynceus_brachyurus[&index=7,age_95%_HPD={0.124422,1.95606}]:0.056635)[&index=15,posterior=0.848298,age_95%_HPD={0.199137,1.98971}]:0.179641,(((Hutchinsoniella_macracantha[&index=3,age_95%_HPD={0,0.379974}]:0.330652,Rehbachiella_kinnekullensis[&index=2,age_95%_HPD={0,0.59075}]:0.210221)[&index=16,posterior=0.987618,age_95%_HPD={0.069176,0.862098}]:0.373800,Lepidocaris_rhyniensis[&index=4,age_95%_HPD={0,1.37412}]:0.164134)[&index=17,posterior=0.626495,age_95%_HPD={0.167139,1.58865}]:0.136132,(Branchinecta_brushii[&index=6,sampled_ancestor=0.000480,age_95%_HPD={0.138108,1.73524}]:-0.009283,Eubranchipus_grubii[&index=5,age_95%_HPD={0.146269,1.74229}]:-0.007387)[&index=18,posterior=0.703735,age_95%_HPD={0.146272,1.74332}]:0.089846)[&index=19,posterior=0.929467,age_95%_HPD={0.206503,1.82501}]:0.238093)[&index=20,posterior=0.574224,age_95%_HPD={0.27562,2.25934}]:0.092047,Castracollis_wilsonae[&index=11,age_95%_HPD={0.192842,2.20484}]:0.182126)[&index=21,posterior=0.426447,age_95%_HPD={0.270565,2.43951}]:0.031732,Almatium_gusevi[&index=1,age_95%_HPD={0.234181,2.31717}]:0.116148,Triops_cancriformis[&index=12,age_95%_HPD={0.259449,2.38534}]:0.094626)[&index=22,posterior=1.000000,age_95%_HPD={0.309532,2.49302}]:0.000000;
+End;

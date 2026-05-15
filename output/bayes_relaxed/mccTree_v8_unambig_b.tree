@@ -1,0 +1,38 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=27;
+	Taxlabels
+		Almatium_gusevi
+		Branchinecta_brushii
+		Bredocaris_admirabilis
+		Cairocaris_triremis
+		Castracollis_wilsonae
+		Cyclestheria_hislopi
+		Daphnia_magna
+		Derocheilocaris_typicus
+		Eubranchipus_grubii
+		Eulimnadia_texana
+		Hemisquilla_ensigera
+		Hesslandona_unisulcataia
+		Hutchinsoniella_macracantha
+		Labidocera_aestiva
+		Lepidocaris_rhyniensis
+		Lynceus_brachyurus
+		Manawa_staceyi
+		Nahecaris_stuertzi
+		Nebalia_brucei
+		Pandalus_borealis
+		Pleomothra_apletocheles
+		Rehbachiella_kinnekullensis
+		Skara_anulata
+		Triops_cancriformis
+		Vargula_hilgendorfi
+		Waptia_fieldensis
+		Yicaris_dianensis
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R](((((((((((((((Manawa_staceyi[&index=9,age_95%_HPD={0,0.941795}]:0.108889,Vargula_hilgendorfi[&index=8,age_95%_HPD={0,0.92634}]:0.123344)[&index=28,posterior=0.884041,age_95%_HPD={0.050564,1.05107}]:0.131275,Hesslandona_unisulcataia[&index=11,age_95%_HPD={0,1.2043}]:0.152171)[&index=29,posterior=0.620175,age_95%_HPD={0.117685,1.13788}]:0.165634,Skara_anulata[&index=10,age_95%_HPD={0.158788,1.35754}]:0.039606)[&index=30,posterior=0.242150,age_95%_HPD={0.240976,1.28623}]:-0.021646,Derocheilocaris_typicus[&index=19,age_95%_HPD={0,0.931211}]:0.370059)[&index=31,posterior=0.502149,age_95%_HPD={0.208042,1.24066}]:0.152827,(Labidocera_aestiva[&index=21,age_95%_HPD={0,1.12627}]:0.085401,Pleomothra_apletocheles[&index=20,age_95%_HPD={0,0.846687}]:0.325953)[&index=32,posterior=0.518424,age_95%_HPD={0.15386,1.15308}]:0.254507)[&index=33,posterior=0.217399,age_95%_HPD={0.315677,1.47675}]:0.110758,Hutchinsoniella_macracantha[&index=12,age_95%_HPD={0.200238,1.46085}]:0.184924)[&index=34,posterior=0.124897,age_95%_HPD={0.439526,1.65828}]:0.020283,Bredocaris_admirabilis[&index=16,age_95%_HPD={0.267552,1.56628}]:0.098230)[&index=35,posterior=0.081004,age_95%_HPD={0.366409,1.62452}]:0.018948,((((Hemisquilla_ensigera[&index=4,age_95%_HPD={0,0.829754}]:0.049831,Pandalus_borealis[&index=17,age_95%_HPD={0,0.816761}]:0.061487)[&index=36,posterior=0.952658,age_95%_HPD={0.017365,0.879069}]:0.264682,(Nahecaris_stuertzi[&index=5,age_95%_HPD={0,1.15089}]:-0.024854,Nebalia_brucei[&index=6,age_95%_HPD={0,1.05072}]:0.059466)[&index=37,posterior=0.412096,age_95%_HPD={0.03654,1.16075}]:0.066224)[&index=38,posterior=0.814899,age_95%_HPD={0.137435,1.17739}]:0.183325,Waptia_fieldensis[&index=18,age_95%_HPD={0,1.07147}]:0.343554)[&index=39,posterior=0.278621,age_95%_HPD={0.265847,1.33858}]:0.119739,Yicaris_dianensis[&index=13,age_95%_HPD={0.202266,1.48601}]:0.089840)[&index=40,posterior=0.239394,age_95%_HPD={0.399143,1.47418}]:0.122076)[&index=41,posterior=0.668433,age_95%_HPD={0.328971,1.68383}]:0.174476,Rehbachiella_kinnekullensis[&index=3,age_95%_HPD={0.329915,1.79462}]:0.159665)[&index=42,posterior=0.999978,age_95%_HPD={0.403091,2.02371}]:0.339712,Cairocaris_triremis[&index=15,age_95%_HPD={0.482123,2.64802}]:-0.020244)[&index=43,posterior=0.261928,age_95%_HPD={0.534066,2.50478}]:0.131008,Lepidocaris_rhyniensis[&index=7,age_95%_HPD={0.42829,2.54504}]:0.188438)[&index=44,posterior=0.348625,age_95%_HPD={0.538695,2.72667}]:0.037716,(Branchinecta_brushii[&index=2,age_95%_HPD={0.44655,2.68279}]:-0.021880,Eubranchipus_grubii[&index=1,age_95%_HPD={0.438888,2.67788}]:-0.019720)[&index=45,posterior=0.902347,age_95%_HPD={0.442206,2.60326}]:0.185016)[&index=46,posterior=0.943729,age_95%_HPD={0.537618,2.82742}]:0.206963,(((Cyclestheria_hislopi[&index=26,age_95%_HPD={0.535285,2.86052}]:0.006689,Daphnia_magna[&index=25,age_95%_HPD={0.504651,2.81459}]:0.026918)[&index=47,posterior=0.909178,age_95%_HPD={0.52226,2.84489}]:0.009894,Eulimnadia_texana[&index=14,age_95%_HPD={0.556542,2.90231}]:-0.015909)[&index=48,posterior=0.450456,age_95%_HPD={0.53148,2.84873}]:0.099727,Lynceus_brachyurus[&index=24,age_95%_HPD={0.541392,2.84416}]:0.132714)[&index=49,posterior=0.966098,age_95%_HPD={0.606817,2.98864}]:0.124881)[&index=50,posterior=0.349976,age_95%_HPD={0.66378,3.16645}]:0.081743,Castracollis_wilsonae[&index=22,age_95%_HPD={0.595368,3.08622}]:0.110941)[&index=51,posterior=0.879547,age_95%_HPD={0.683739,3.22903}]:0.125698,Almatium_gusevi[&index=27,age_95%_HPD={0.676195,3.27564}]:0.104562,Triops_cancriformis[&index=23,age_95%_HPD={0.680915,3.32778}]:0.059412)[&index=52,posterior=1.000000,age_95%_HPD={0.714538,3.40329}]:0.000000;
+End;
