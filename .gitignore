@@ -6,3 +6,6 @@ output/relaxed/*.log
 output/simple/*.log
 output/**/*.var
 output/**/*.trees
+
+logs/
+tnt_settings.log
