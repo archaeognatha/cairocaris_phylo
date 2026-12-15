@@ -1,0 +1,8 @@
+seed(111)
+matrix_file = "data/v9_revised_matrices_Nov_2026/matrix_complete_updated.nex"
+extra = "_v9_all_full_run1"
+checkpoint_file = "output/checkpoints/simple_all_full_run1.state"
+resume = false
+source("scripts/mcmc_mk_shrimp.Rev")
+write("finished", filename="logs/simple_all_full_run1.done")
+q()

@@ -1,7 +1,11 @@
-setwd("Dropbox/Work/Devonian terr ecosystems/shrimp_description/ShrimpPhyloAnalysis")
+################################################################################
+# mcmc_mk_shrimp.Rev: simple Mk model (equal transition rates) + gamma.
+# Expects matrix_file, extra, checkpoint_file and resume to be set by a driver
+# in scripts/drivers/. Run from the project folder.
+################################################################################
+
 # read the data
-morpho <- readDiscreteCharacterData("data/shrimp_matrix_v8_trimmed.nex")
-extra = "_v8_SkaraMxpd_b"
+morpho <- readDiscreteCharacterData(matrix_file)
 
 num_taxa <- morpho.size()
 num_branches <- 2 * num_taxa - 3
@@ -19,6 +23,9 @@ source("scripts/mk_model_gamma.Rev")
 # create workspace model variable with fully specified model DAG:
 mymodel = model(phylogeny)
 
+# set number of cycles
+cycs = 60000
+
 # specify monitors and output file names:
 monitors = VectorMonitors()
 monitors.append( mnModel(filename="output/simple/mk_gamma" + extra + ".log", printgen=10))
@@ -29,9 +36,15 @@ monitors.append( mnStochasticVariable(filename="output/simple/mk_gamma" + extra 
 # create workspace variable defining our MCMC run
 mymcmc = mcmc(mymodel, monitors, moves, nruns=1, combine="none")
 
-# execute analysis with 50,000 cycles:
-mymcmc.burnin( generations = 400, tuningInterval = 10)
-mymcmc.run(generations=60000)
+# Fresh run: tune with a burn-in phase. Resumed run: reload saved state instead.
+if (resume) {
+    mymcmc.initializeFromCheckpoint(checkpoint_file)
+} else {
+    mymcmc.burnin(generations=400, tuningInterval=10)
+}
+
+# execute analysis. saves the chain's state every checkpointInterval generations
+mymcmc.run(generations=cycs, checkpointInterval=5000, checkpointFile=checkpoint_file)
 
 # Read in tree traces
 tree_trace = readTreeTrace("output/simple/mk_gamma"+ extra + ".trees", burnin=0.25)
@@ -39,5 +52,3 @@ tree_trace = readTreeTrace("output/simple/mk_gamma"+ extra + ".trees", burnin=0.
 # save majority-rule consensus trees for both runs:
 mapTree(trace=tree_trace, file="output/simple/mapTree" + extra + ".tree")
 mccTree(trace=tree_trace, file="output/simple/mccTree" + extra + ".tree")
-
-#q() # closes RevBayes when the Markov chain has terminated

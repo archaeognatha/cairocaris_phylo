@@ -1,0 +1,11 @@
+#NEXUS
+
+begin trees ; 
+tree tnt_1 = [&U] 
+(Waptia_fieldensis ,(Yicaris_dianensis ,(((Skara_anulata ,(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,(Cairocaris_triremis ,(Lepidocaris_rhyniensis ,((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),(Lynceus_brachyurus ,(Eulimnadia_texana ,(Cyclestheria_hislopi ,Daphnia_magna )))))))))),(Bredocaris_admirabilis ,((Labidocera_aestiva ,(Pleomothra_apletocheles ,Derocheilocaris_typicus )),(Vargula_hilgendorfi ,Manawa_staceyi )))),((Pandalus_borealis ,Hemisquilla_ensigera ),(Nebalia_brucei ,Nahecaris_stuertzi )))));
+tree tnt_2 = [&U] 
+(Waptia_fieldensis ,(Yicaris_dianensis ,(((Skara_anulata ,(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,(Cairocaris_triremis ,(Lepidocaris_rhyniensis ,((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),((Lynceus_brachyurus ,Eulimnadia_texana ),(Cyclestheria_hislopi ,Daphnia_magna ))))))))),(Bredocaris_admirabilis ,((Labidocera_aestiva ,(Pleomothra_apletocheles ,Derocheilocaris_typicus )),(Vargula_hilgendorfi ,Manawa_staceyi )))),((Pandalus_borealis ,Hemisquilla_ensigera ),(Nebalia_brucei ,Nahecaris_stuertzi )))));
+tree tnt_3 = [&U] 
+(Waptia_fieldensis ,(Yicaris_dianensis ,(((Skara_anulata ,(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,(Cairocaris_triremis ,(Lepidocaris_rhyniensis ,((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),(Lynceus_brachyurus ,Eulimnadia_texana ,(Cyclestheria_hislopi ,Daphnia_magna ))))))))),(Bredocaris_admirabilis ,((Labidocera_aestiva ,(Pleomothra_apletocheles ,Derocheilocaris_typicus )),(Vargula_hilgendorfi ,Manawa_staceyi )))),((Pandalus_borealis ,Hemisquilla_ensigera ),(Nebalia_brucei ,Nahecaris_stuertzi )))));
+
+end ; 

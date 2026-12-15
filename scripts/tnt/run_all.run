@@ -1,0 +1,6 @@
+proc scripts/tnt/all_full.run;
+proc scripts/tnt/all_notent.run;
+proc scripts/tnt/all_1foodgroove.run;
+proc scripts/tnt/branch_full.run;
+proc scripts/tnt/branch_notent.run;
+proc/;

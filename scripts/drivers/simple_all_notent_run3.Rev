@@ -1,0 +1,8 @@
+seed(213)
+matrix_file = "data/v9_revised_matrices_Nov_2026/matrix_notentative_updated.nex"
+extra = "_v9_all_notent_run3"
+checkpoint_file = "output/checkpoints/simple_all_notent_run3.state"
+resume = false
+source("scripts/mcmc_mk_shrimp.Rev")
+write("finished", filename="logs/simple_all_notent_run3.done")
+q()

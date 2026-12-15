@@ -1,11 +1,13 @@
+################################################################################
+# mcmc_mk_shrimp_discretized_multistate.Rev: "relaxed" model 
+# Expects matrix_file, extra, checkpoint_file and resume to be set by a driver
+# in scripts/drivers/. Run from the project folder.
+################################################################################
 
-setwd("Dropbox/Work/Devonian terr ecosystems/shrimp_description/ShrimpPhyloAnalysis")
 # read the data
-morpho <- readDiscreteCharacterData("data/shrimp_matrix_v8_trimmed_notergo.nex")
-extra = "_v8_notergo_b"
+morpho <- readDiscreteCharacterData(matrix_file)
 
 num_taxa <- morpho.size()
-
 num_branches <- 2 * num_taxa - 3
 taxa <- morpho.names()
 
@@ -32,27 +34,32 @@ cycs = 3000000
 
 # specify monitors and output file names:
 monitors = VectorMonitors()
-monitors.append( mnModel(filename="output/mk_gamma_relaxed_" + cycs + "cycles" + extra + ".log", printgen=10))
-monitors.append( mnFile(filename="output/mk_gamma_relaxed" + extra + ".trees", printgen=10, phylogeny))
+monitors.append( mnModel(filename="output/relaxed/mk_gamma_relaxed_" + cycs + "cycles" + extra + ".log", printgen=10))
+monitors.append( mnFile(filename="output/relaxed/mk_gamma_relaxed" + extra + ".trees", printgen=10, phylogeny))
 monitors.append( mnScreen(printgen=100))
-monitors.append( mnStochasticVariable(filename="output/mk_gamma_relaxed" + extra + "_posterior.var",printgen=10) ) #for simulating datasets with model later
+monitors.append( mnStochasticVariable(filename="output/relaxed/mk_gamma_relaxed" + extra + "_posterior.var",printgen=10) ) #for simulating datasets with model later
 
 # create workspace variable defining our MCMC run
+# NEVER USE COMBINE="MIXED"!!!!
 mymcmc = mcmc(mymodel, monitors, moves, nruns=1, combine="none", moveschedule = "single")
 
-# NEVER USE COMBINE="MIXED"!!!!
 
 #running the MCMC
-#execute analysis:
-mymcmc.burnin( generations = 1000, tuningInterval = 10)
-mymcmc.run(generations=cycs)
+# Fresh run: tune with a burn-in phase. Resumed run: reload saved state instead.
+if (resume) {
+    mymcmc.initializeFromCheckpoint(checkpoint_file)
+} else {
+    mymcmc.burnin(generations=1000, tuningInterval=10)
+}
+
+# Saves the chain's state every checkpointInterval generations (~every few minutes)
+mymcmc.run(generations=cycs, checkpointInterval=50000, checkpointFile=checkpoint_file)
 mymcmc.operatorSummary()
 
+
 # Read in tree traces
-tree_trace_relaxed = readTreeTrace("output/mk_gamma_relaxed" +  extra + ".trees", burnin=0.25)
+tree_trace_relaxed = readTreeTrace("output/relaxed/mk_gamma_relaxed" +  extra + ".trees", burnin=0.25)
 
-# save majority-rule consensus trees for both runs:
-mapTree(trace=tree_trace_relaxed, file="output/mapTree" + extra + ".tree")
-mccTree(trace=tree_trace_relaxed, file="output/mccTree" + extra + ".tree")
-
-q() # closes RevBayes when the Markov chain has terminated
+# save mcc and map consensus trees for both runs:
+mapTree(trace=tree_trace_relaxed, file="output/relaxed/mapTree" + extra + ".tree")
+mccTree(trace=tree_trace_relaxed, file="output/relaxed/mccTree" + extra + ".tree")

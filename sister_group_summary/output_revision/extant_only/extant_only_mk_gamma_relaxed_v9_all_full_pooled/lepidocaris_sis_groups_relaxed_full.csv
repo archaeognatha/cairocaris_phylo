@@ -1,0 +1,15 @@
+"","as.character.these_clades.","Freq"
+"1","c(""Branchinecta_brushii"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.4516
+"2","c(""Branchinecta_brushii"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",0.32465
+"3","c(""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.209516666666667
+"4","c(""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",0.00663333333333333
+"5","c(""Branchinecta_brushii"", ""Lepidocaris_rhyniensis"")",0.006
+"6","c(""Branchinecta_brushii"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000416666666666667
+"7","c(""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000383333333333333
+"8","c(""Branchinecta_brushii"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Manawa_staceyi"", ""Triops_cancriformis"", ""Vargula_hilgendorfi"")",0.000216666666666667
+"9","c(""Branchinecta_brushii"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"", ""Triops_cancriformis"")",0.000216666666666667
+"10","c(""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"")",0.000166666666666667
+"11","c(""Lepidocaris_rhyniensis"", ""Triops_cancriformis"")",1e-04
+"12","c(""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Manawa_staceyi"", ""Triops_cancriformis"", ""Vargula_hilgendorfi"")",5e-05
+"13","c(""Bredocaris_admirabilis"", ""Derocheilocaris_typicus"", ""Hemisquilla_ensigera"", ""Hutchinsoniella_macracantha"", ""Labidocera_aestiva"", ""Lepidocaris_rhyniensis"", ""Manawa_staceyi"", ""Nahecaris_stuertzi"", ""Nebalia_brucei"", ""Pandalus_borealis"", ""Pleomothra_apletocheles"", ""Skara_anulata"", ""Vargula_hilgendorfi"")",3.33333333333333e-05
+"14","c(""Branchinecta_brushii"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"")",1.66666666666667e-05

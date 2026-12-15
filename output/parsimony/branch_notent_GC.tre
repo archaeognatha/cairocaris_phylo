@@ -1,0 +1,9 @@
+#NEXUS
+
+begin trees ; 
+tree tagged_tree = [&U] 
+(Hutchinsoniella_macracantha /0,(Rehbachiella_kinnekullensis /3,((Cairocaris_triremis /1,Lepidocaris_rhyniensis /6)52/1,((Branchinecta_brushii /0,Eubranchipus_grubii /1)96/4,((Triops_cancriformis /3,Almatium_gusevi /4,Castracollis_wilsonae /4)23/1,(Lynceus_brachyurus /1,(Eulimnadia_texana /1,(Cyclestheria_hislopi /0,Daphnia_magna /1)80/4)14/1)65/4)81/5)72/3)80/8)100/0)/;
+tree tnt_1 = [&U] 
+(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,((Cairocaris_triremis ,Lepidocaris_rhyniensis ),((Branchinecta_brushii ,Eubranchipus_grubii ),((Triops_cancriformis ,Almatium_gusevi ,Castracollis_wilsonae ),(Lynceus_brachyurus ,(Eulimnadia_texana ,(Cyclestheria_hislopi ,Daphnia_magna ))))))));
+
+end ; 

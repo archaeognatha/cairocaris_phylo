@@ -1,0 +1,11 @@
+"","as.character.these_clades.","Freq"
+"1","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.755683333333333
+"2","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.1747
+"3","c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.05735
+"4","c(""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.00608333333333333
+"5","c(""Branchinecta_brushii"", ""Cairocaris_triremis"")",0.0051
+"6","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Pleomothra_apletocheles"", ""Triops_cancriformis"")",0.00065
+"7","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.00025
+"8","c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",6.66666666666667e-05
+"9","c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"")",6.66666666666667e-05
+"10","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"", ""Triops_cancriformis"")",5e-05

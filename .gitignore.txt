@@ -1,0 +1,7 @@
+sister_group_summary
+
+scripts/prune_taxon.R
+
+output/*.log
+output/*.var
+output/*.trees

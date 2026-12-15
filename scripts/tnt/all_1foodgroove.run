@@ -1,0 +1,27 @@
+mxram 1000;
+log output/parsimony/all_1foodgroove_tnt.log;
+proc data/v9_revised_matrices_Nov_2026/matrix_1foodgroove_updated.tnt;
+taxname=;
+taxcode - Hesslandona_unisulcataia;
+outgroup Waptia_fieldensis;
+
+piwe=3;
+hold 10000;
+rseed 1;
+
+xmult = replic 100 ratchet 10 drift 10 fuse 3;
+
+nelsen*;
+export - output/parsimony/all_1foodgroove_mpts_and_strict.tre;
+
+keep 0;
+ttags =;
+rseed 1;
+resample sym probability 33 replications 1000 gc cut 10;
+blength *;
+ttags );
+export - output/parsimony/all_1foodgroove_GC.tre;
+ttags -;
+
+log/;
+proc/;

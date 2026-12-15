@@ -1,0 +1,11 @@
+#NEXUS
+
+begin trees ; 
+tree tnt_1 = [&U] 
+(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,((Cairocaris_triremis ,Lepidocaris_rhyniensis ),((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),(Eulimnadia_texana ,(Lynceus_brachyurus ,(Cyclestheria_hislopi ,Daphnia_magna ))))))));
+tree tnt_2 = [&U] 
+(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,((Cairocaris_triremis ,Lepidocaris_rhyniensis ),((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),((Lynceus_brachyurus ,Eulimnadia_texana ),(Cyclestheria_hislopi ,Daphnia_magna )))))));
+tree tnt_3 = [&U] 
+(Hutchinsoniella_macracantha ,(Rehbachiella_kinnekullensis ,((Cairocaris_triremis ,Lepidocaris_rhyniensis ),((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),(Lynceus_brachyurus ,Eulimnadia_texana ,(Cyclestheria_hislopi ,Daphnia_magna )))))));
+
+end ; 

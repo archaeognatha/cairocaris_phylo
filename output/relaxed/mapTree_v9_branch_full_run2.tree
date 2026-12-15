@@ -1,0 +1,24 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=13;
+	Taxlabels
+		Almatium_gusevi
+		Branchinecta_brushii
+		Cairocaris_triremis
+		Castracollis_wilsonae
+		Cyclestheria_hislopi
+		Daphnia_magna
+		Eubranchipus_grubii
+		Eulimnadia_texana
+		Hutchinsoniella_macracantha
+		Lepidocaris_rhyniensis
+		Lynceus_brachyurus
+		Rehbachiella_kinnekullensis
+		Triops_cancriformis
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R](((((((Hutchinsoniella_macracantha[&index=12,age_95%_HPD={0,0.135486}]:0.302947,Rehbachiella_kinnekullensis[&index=2,age_95%_HPD={0,0.548996}]:0.110843)[&index=14,age_95%_HPD={0.062418,0.689761}]:0.225412[&posterior=0.988147],Cairocaris_triremis[&index=13,age_95%_HPD={0.085036,1.1804}]:0.012448)[&index=15,age_95%_HPD={0.122552,1.12015}]:0.069884[&posterior=0.542282],Lepidocaris_rhyniensis[&index=6,age_95%_HPD={0,1.03158}]:0.166886)[&index=16,age_95%_HPD={0.149743,1.25249}]:0.113573[&posterior=0.664495],(Branchinecta_brushii[&index=4,age_95%_HPD={0.099061,1.36367}]:-0.017310,Eubranchipus_grubii[&index=3,age_95%_HPD={0.106285,1.37319}]:-0.015689)[&index=17,age_95%_HPD={0.094534,1.32472}]:0.101742[&posterior=0.769303])[&index=18,age_95%_HPD={0.178236,1.46348}]:0.228623[&posterior=0.988387],(((Cyclestheria_hislopi[&index=8,age_95%_HPD={0.087222,1.59524}]:-0.000521,Daphnia_magna[&index=9,age_95%_HPD={0.077733,1.57833}]:0.017738)[&index=19,age_95%_HPD={0.106603,1.59349}]:0.021397[&posterior=0.896209],Eulimnadia_texana[&index=11,age_95%_HPD={0.102783,1.64843}]:-0.003717)[&index=20,age_95%_HPD={0.137276,1.58903}]:0.040403[&posterior=0.515895],Lynceus_brachyurus[&index=10,age_95%_HPD={0.071222,1.60082}]:0.062543)[&index=21,age_95%_HPD={0.154174,1.63047}]:0.169787[&posterior=0.888214])[&index=22,age_95%_HPD={0.249299,1.91675}]:0.083296[&posterior=0.543313],Castracollis_wilsonae[&index=5,age_95%_HPD={0.168519,1.86757}]:0.156024)[&index=23,age_95%_HPD={0.264929,2.09463}]:0.029806[&posterior=0.461740],Almatium_gusevi[&index=1,age_95%_HPD={0.232608,1.98956}]:0.101927,Triops_cancriformis[&index=7,age_95%_HPD={0.209503,2.00239}]:0.099509)[&index=24,age_95%_HPD={0.283468,2.13099}]:0.000000[&posterior=1.000000];
+End;

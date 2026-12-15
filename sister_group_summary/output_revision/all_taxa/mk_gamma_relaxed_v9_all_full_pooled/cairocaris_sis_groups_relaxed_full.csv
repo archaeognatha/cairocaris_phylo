@@ -1,0 +1,28 @@
+"","as.character.these_clades.","Freq"
+"1","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.506671641791045
+"2","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.154925373134328
+"3","c(""Cairocaris_triremis"", ""Lepidocaris_rhyniensis"")",0.0993134328358209
+"4","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0796716417910448
+"5","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",0.0672089552238806
+"6","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0580746268656716
+"7","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.0188208955223881
+"8","c(""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.00535820895522388
+"9","c(""Branchinecta_brushii"", ""Cairocaris_triremis"")",0.00486567164179105
+"10","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.00326865671641791
+"11","c(""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Lepidocaris_rhyniensis"")",0.000298507462686567
+"12","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000253731343283582
+"13","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000208955223880597
+"14","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Manawa_staceyi"", ""Triops_cancriformis"", ""Vargula_hilgendorfi"")",0.00017910447761194
+"15","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000164179104477612
+"16","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.000119402985074627
+"17","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Manawa_staceyi"", ""Triops_cancriformis"", ""Vargula_hilgendorfi"")",0.000104477611940299
+"18","c(""Cairocaris_triremis"", ""Castracollis_wilsonae"")",8.95522388059702e-05
+"19","c(""Cairocaris_triremis"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",8.95522388059702e-05
+"20","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Lepidocaris_rhyniensis"")",7.46268656716418e-05
+"21","c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"")",5.97014925373134e-05
+"22","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"", ""Triops_cancriformis"")",4.47761194029851e-05
+"23","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",2.98507462686567e-05
+"24","c(""Almatium_gusevi"", ""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Eubranchipus_grubii"", ""Triops_cancriformis"")",2.98507462686567e-05
+"25","c(""Almatium_gusevi"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lepidocaris_rhyniensis"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",2.98507462686567e-05
+"26","c(""Bredocaris_admirabilis"", ""Cairocaris_triremis"", ""Derocheilocaris_typicus"", ""Hemisquilla_ensigera"", ""Hutchinsoniella_macracantha"", ""Labidocera_aestiva"", ""Lepidocaris_rhyniensis"", ""Manawa_staceyi"", ""Nahecaris_stuertzi"", ""Nebalia_brucei"", ""Pandalus_borealis"", ""Pleomothra_apletocheles"", ""Rehbachiella_kinnekullensis"", ""Skara_anulata"", ""Vargula_hilgendorfi"", ""Yicaris_dianensis"")",2.98507462686567e-05
+"27","c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Castracollis_wilsonae"", ""Eubranchipus_grubii"", ""Lepidocaris_rhyniensis"")",1.49253731343284e-05

@@ -1,10 +1,9 @@
 ################################################################################
 #
-# RevBayes Example: Inferring a Phylogeny of Fossil Echinoderms Using the Mk Model
+# Based on RevBayes example: Inferring a Phylogeny of Fossil Echinoderms Using the Mk Model
+# by April M. Wright, Michael J. Landis, Sebastian Höhna
 #
 # This file: Specifies the morphological substitution model  ...
-#
-# authors:  April M. Wright, Michael J. Landis, Sebastian Höhna
 #
 ################################################################################
 

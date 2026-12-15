@@ -1,0 +1,24 @@
+#NEXUS
+
+	Begin taxa;
+	Dimensions ntax=13;
+	Taxlabels
+		Almatium_gusevi
+		Branchinecta_brushii
+		Cairocaris_triremis
+		Castracollis_wilsonae
+		Cyclestheria_hislopi
+		Daphnia_magna
+		Eubranchipus_grubii
+		Eulimnadia_texana
+		Hutchinsoniella_macracantha
+		Lepidocaris_rhyniensis
+		Lynceus_brachyurus
+		Rehbachiella_kinnekullensis
+		Triops_cancriformis
+		;
+End;
+
+Begin trees;
+tree TREE1 = [&R](((((((Hutchinsoniella_macracantha[&index=7,age_95%_HPD={0,0.043647}]:0.253471,Rehbachiella_kinnekullensis[&index=6,age_95%_HPD={0,0.436143}]:0.077137)[&index=14,age_95%_HPD={0.061676,0.523309}]:0.198080[&posterior=0.995482],Cairocaris_triremis[&index=9,age_95%_HPD={0.071543,0.846823}]:0.051375)[&index=15,age_95%_HPD={0.119107,0.863819}]:0.036816[&posterior=0.375102],Lepidocaris_rhyniensis[&index=8,age_95%_HPD={0,0.713305}]:0.173169)[&index=16,age_95%_HPD={0.121491,0.920165}]:0.071912[&posterior=0.707028],(Branchinecta_brushii[&index=10,age_95%_HPD={0.09761,0.980348}]:-0.005205,Eubranchipus_grubii[&index=11,sampled_ancestor=0.000074,age_95%_HPD={0.098134,0.977792}]:-0.002050)[&index=17,age_95%_HPD={0.102561,0.960444}]:0.078197[&posterior=0.869214])[&index=18,age_95%_HPD={0.157042,1.07018}]:0.141234[&posterior=0.996001],(((Cyclestheria_hislopi[&index=2,age_95%_HPD={0.059425,1.01947}]:0.018548,Daphnia_magna[&index=3,age_95%_HPD={0.065769,1.02458}]:0.032723)[&index=19,age_95%_HPD={0.082843,1.04793}]:0.055399[&posterior=0.975709],Eulimnadia_texana[&index=5,age_95%_HPD={0.086258,1.07488}]:0.041478)[&index=20,age_95%_HPD={0.120368,1.1173}]:0.039213[&posterior=0.664297],Lynceus_brachyurus[&index=4,age_95%_HPD={0.085233,1.10172}]:0.077757)[&index=21,age_95%_HPD={0.142072,1.17701}]:0.104903[&posterior=0.971118])[&index=22,age_95%_HPD={0.195772,1.31631}]:0.057122[&posterior=0.578760],Castracollis_wilsonae[&index=13,age_95%_HPD={0.137126,1.26514}]:0.126960)[&index=23,age_95%_HPD={0.207461,1.44738}]:0.040100[&posterior=0.491076],Almatium_gusevi[&index=1,age_95%_HPD={0.174562,1.36956}]:0.100353,Triops_cancriformis[&index=12,age_95%_HPD={0.162564,1.3822}]:0.096694)[&index=24,age_95%_HPD={0.239777,1.51483}]:0.000000[&posterior=1.000000];
+End;

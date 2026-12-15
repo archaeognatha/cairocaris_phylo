@@ -1,0 +1,8 @@
+seed(322)
+matrix_file = "data/v9_revised_matrices_Nov_2026/matrix_branch_updated.nex"
+extra = "_v9_branch_full_run2"
+checkpoint_file = "output/checkpoints/relaxed_branch_full_run2.state"
+resume = false
+source("scripts/mcmc_mk_shrimp_discretized_multistate.Rev")
+write("finished", filename="logs/relaxed_branch_full_run2.done")
+q()

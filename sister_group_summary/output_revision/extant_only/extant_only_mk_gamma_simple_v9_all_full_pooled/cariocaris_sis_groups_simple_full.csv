@@ -1,0 +1,9 @@
+,as.character.these_clades.,Freq
+1,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eubranchipus_grubii"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.696076923
+2,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.217846154
+3,"c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"", ""Triops_cancriformis"")",0.081153846
+4,"c(""Cairocaris_triremis"", ""Eubranchipus_grubii"")",0.002846154
+5,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"")",0.001692308
+6,"c(""Branchinecta_brushii"", ""Cairocaris_triremis"", ""Eubranchipus_grubii"", ""Triops_cancriformis"")",0.000230769
+7,"c(""Bredocaris_admirabilis"", ""Cairocaris_triremis"", ""Derocheilocaris_typicus"", ""Hemisquilla_ensigera"", ""Hutchinsoniella_macracantha"", ""Labidocera_aestiva"", ""Manawa_staceyi"", ""Nahecaris_stuertzi"", ""Nebalia_brucei"", ""Pandalus_borealis"", ""Pleomothra_apletocheles"", ""Skara_anulata"", ""Vargula_hilgendorfi"")",7.69230769230769e-05
+8,"c(""Cairocaris_triremis"", ""Cyclestheria_hislopi"", ""Daphnia_magna"", ""Eulimnadia_texana"", ""Lynceus_brachyurus"")",7.69230769230769e-05
