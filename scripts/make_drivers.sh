@@ -1,15 +1,15 @@
 #!/bin/bash
 # make_drivers.sh: writes one RevBayes driver per subset x model x chain.
-# Run from the project folder:  bash make_drivers.sh
+# Run from the project folder:  bash scripts/make_drivers.sh
 #
 
 version="v9"
 
 # label:matrix_file
-subsets="all_full:data/v9_revised_matrices_Nov_2026/matrix_complete_updated.nex
-all_notent:data/v9_revised_matrices_Nov_2026/matrix_notentative_updated.nex
-branch_full:data/v9_revised_matrices_Nov_2026/matrix_branch_updated.nex
-branch_notent:data/v9_revised_matrices_Nov_2026/matrix_notentativebranch_updated.nex"
+subsets="all_full:data/v9_revised_matrices/matrix_complete_updated.nex
+all_notent:data/v9_revised_matrices/matrix_notentative_updated.nex
+branch_full:data/v9_revised_matrices/matrix_branch_updated.nex
+branch_notent:data/v9_revised_matrices/matrix_notentativebranch_updated.nex"
 
 mkdir -p scripts/drivers logs output/simple output/relaxed output/checkpoints
 

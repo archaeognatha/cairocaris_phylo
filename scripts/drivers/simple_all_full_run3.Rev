@@ -1,5 +1,5 @@
 seed(113)
-matrix_file = "data/v9_revised_matrices_Nov_2026/matrix_complete_updated.nex"
+matrix_file = "data/v9_revised_matrices/matrix_complete_updated.nex"
 extra = "_v9_all_full_run3"
 checkpoint_file = "output/checkpoints/simple_all_full_run3.state"
 resume = false

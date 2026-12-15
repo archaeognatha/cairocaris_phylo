@@ -1,6 +1,6 @@
 mxram 1000;
 log output/parsimony/branch_notent_tnt.log;
-proc data/v9_revised_matrices_Nov_2026/matrix_notentativebranch_updated.tnt;
+proc data/v9_revised_matrices_withHesslandona/matrix_notentativebranch_updated.tnt;
 taxname=;
 
 outgroup Hutchinsoniella_macracantha;

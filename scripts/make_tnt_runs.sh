@@ -2,17 +2,17 @@
 # make_tnt_runs.sh: writes one TNT script per matrix, reproducing the GUI
 # settings (implied weighting k=3, New Technology search, symmetric resampling),
 # plus run_all.run, which runs them one after another.
-# Run from the project folder:  bash make_tnt_runs.sh
+# Run from the project folder:  bash scripts/make_tnt_runs.sh
 #
 # Then, in Terminal from the project folder, start command-line TNT and type:
 #   proc scripts/tnt/run_all.run;
 
 # label:matrix:outgroup  (no spaces)
-subsets="all_full:data/v9_revised_matrices_Nov_2026/matrix_complete_updated.tnt:Waptia_fieldensis
-all_notent:data/v9_revised_matrices_Nov_2026/matrix_notentative_updated.tnt:Waptia_fieldensis
-all_1foodgroove:data/v9_revised_matrices_Nov_2026/matrix_1foodgroove_updated.tnt:Waptia_fieldensis
-branch_full:data/v9_revised_matrices_Nov_2026/matrix_branch_updated.tnt:Hutchinsoniella_macracantha
-branch_notent:data/v9_revised_matrices_Nov_2026/matrix_notentativebranch_updated.tnt:Hutchinsoniella_macracantha"
+subsets="all_full:data/v9_revised_matrices_withHesslandona/matrix_complete_updated.tnt:Waptia_fieldensis
+all_notent:data/v9_revised_matrices_withHesslandona/matrix_notentative_updated.tnt:Waptia_fieldensis
+all_1foodgroove:data/v9_revised_matrices_withHesslandona/matrix_1foodgroove_updated.tnt:Waptia_fieldensis
+branch_full:data/v9_revised_matrices_withHesslandona/matrix_branch_updated.tnt:Hutchinsoniella_macracantha
+branch_notent:data/v9_revised_matrices_withHesslandona/matrix_notentativebranch_updated.tnt:Hutchinsoniella_macracantha"
 
 outdir="output/parsimony"
 mkdir -p scripts/tnt "$outdir"

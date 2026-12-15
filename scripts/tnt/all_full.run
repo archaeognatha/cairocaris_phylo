@@ -1,6 +1,6 @@
 mxram 1000;
 log output/parsimony/all_full_tnt.log;
-proc data/v9_revised_matrices_Nov_2026/matrix_complete_updated.tnt;
+proc data/v9_revised_matrices_withHesslandona/matrix_complete_updated.tnt;
 taxname=;
 taxcode - Hesslandona_unisulcataia;
 outgroup Waptia_fieldensis;

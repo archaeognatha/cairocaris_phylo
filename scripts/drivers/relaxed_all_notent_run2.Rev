@@ -1,5 +1,5 @@
 seed(222)
-matrix_file = "data/v9_revised_matrices_Nov_2026/matrix_notentative_updated.nex"
+matrix_file = "data/v9_revised_matrices/matrix_notentative_updated.nex"
 extra = "_v9_all_notent_run2"
 checkpoint_file = "output/checkpoints/relaxed_all_notent_run2.state"
 resume = false
