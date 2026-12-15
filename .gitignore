@@ -2,6 +2,7 @@ sister_group_summary
 
 scripts/prune_taxon.R
 
-output/**/*.log
+output/relaxed/*.log
+output/simple/*.log
 output/**/*.var
 output/**/*.trees

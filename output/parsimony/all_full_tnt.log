@@ -1,0 +1,39 @@
+Reading from data/v9_revised_matrices_Nov_2026/matrix_complete_updated.tnt 
+Matrix (82x27, 16 states). Memory required for data: 0.18 Mbytes 
+Again reading from scripts/tnt/all_full.run 
+Taxon names is ON 
+26 active, 1 inactive taxa 
+Outgroup is taxon 26  -  Waptia_fieldensis 
+Implied Weighting is ON 
+Space for 10000 trees in memory 
+Random seed is 1 
+Repl. Algor.     Tree        Score       Best Score   Time       Rearrangs.
+1     FUSE     100           ------      ------       0:00:00    31,360,768    
+Completed search.
+Total rearrangements examined: 31,360,768. 
+No target score defined.  Best score hit 1 times.
+Best score: 25.45357.  2 trees retained. 
+ 
+Note: for consensus calculation, trees will be 
+temporarily collapsed (when min. branch length = 0) 
+Strict consensus of 2 trees (1 taxa excluded) calculated, as tree 2 
+ 
+WARNING: 
+File "output/parsimony/all_full_mpts_and_strict.tre" already exists.  It will be overwritten. 
+ 
+Saved trees (Nexus format) to file output/parsimony/all_full_mpts_and_strict.tre 
+0 trees in memory 
+Random seed is 1 
+Copied legends: "GC values, 1000 replicates, cut=10 (tree 0) - Symmetric Resampling (P=33)" 
+Average group support: 46.4 
+ 
+Copied legends: "Tree 0 min. branch lengths" 
+ 
+WARNING: 
+File "output/parsimony/all_full_GC.tre" already exists.  It will be overwritten. 
+ 
+Saved trees (Nexus format) to file output/parsimony/all_full_GC.tre 
+ 
+WARNING: 
+Existing tree-tags will be erased 
+ 

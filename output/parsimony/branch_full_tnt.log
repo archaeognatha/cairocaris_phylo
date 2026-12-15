@@ -1,0 +1,38 @@
+Reading from data/v9_revised_matrices_Nov_2026/matrix_branch_updated.tnt 
+Matrix (60x13, 16 states). Memory required for data: 0.12 Mbytes 
+Again reading from scripts/tnt/branch_full.run 
+Taxon names is ON 
+Outgroup is taxon 12  -  Hutchinsoniella_macracantha 
+Implied Weighting is ON 
+Space for 10000 trees in memory 
+Random seed is 1 
+Repl. Algor.     Tree        Score       Best Score   Time       Rearrangs.
+1     FUSE     100           ------      ------       0:00:00    3,180,826     
+Completed search.
+Total rearrangements examined: 3,180,826. 
+No target score defined.  Best score hit 1 times.
+Best score: 8.15000.  1 trees retained. 
+ 
+Note: for consensus calculation, trees will be 
+temporarily collapsed (when min. branch length = 0) 
+Strict consensus of 1 trees (0 taxa excluded) calculated, as tree 1 
+ 
+WARNING: 
+File "output/parsimony/branch_full_mpts_and_strict.tre" already exists.  It will be overwritten. 
+ 
+Saved trees (Nexus format) to file output/parsimony/branch_full_mpts_and_strict.tre 
+0 trees in memory 
+Random seed is 1 
+Copied legends: "GC values, 1000 replicates, cut=10 (tree 0) - Symmetric Resampling (P=33)" 
+Average group support: 59.5 
+ 
+Copied legends: "Tree 0 min. branch lengths" 
+ 
+WARNING: 
+File "output/parsimony/branch_full_GC.tre" already exists.  It will be overwritten. 
+ 
+Saved trees (Nexus format) to file output/parsimony/branch_full_GC.tre 
+ 
+WARNING: 
+Existing tree-tags will be erased 
+ 
