@@ -14,7 +14,7 @@ for label in $labels; do
   for model in simple relaxed; do
     # thin = keep every Nth post-burn-in tree to save memory
     if [ "$model" = "simple" ]; then
-      dir="output/simple";  prefix="mk_gamma";         thin=1
+      dir="output/simple";  prefix="mk_gamma_simple";         thin=1
     else
       dir="output/relaxed"; prefix="mk_gamma_relaxed"; thin=10
     fi

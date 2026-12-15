@@ -47,7 +47,7 @@ if (resume) {
 mymcmc.run(generations=cycs, checkpointInterval=5000, checkpointFile=checkpoint_file)
 
 # Read in tree traces
-tree_trace = readTreeTrace("output/simple/mk_gamma"+ extra + ".trees", burnin=0.25)
+tree_trace = readTreeTrace("output/simple/mk_gamma_simple"+ extra + ".trees", burnin=0.25)
 
 # save majority-rule consensus trees for both runs:
 mapTree(trace=tree_trace, file="output/simple/mapTree_simple" + extra + ".tree")

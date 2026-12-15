@@ -61,5 +61,5 @@ mymcmc.operatorSummary()
 tree_trace_relaxed = readTreeTrace("output/relaxed/mk_gamma_relaxed" +  extra + ".trees", burnin=0.25)
 
 # save mcc and map consensus trees for both runs:
-mapTree(trace=tree_trace_relaxed, file="output/relaxed/mapTree" + extra + ".tree")
-mccTree(trace=tree_trace_relaxed, file="output/relaxed/mccTree" + extra + ".tree")
+mapTree(trace=tree_trace_relaxed, file="output/relaxed/mapTree_relaxed" + extra + ".tree")
+mccTree(trace=tree_trace_relaxed, file="output/relaxed/mccTree_relaxed" + extra + ".tree")
