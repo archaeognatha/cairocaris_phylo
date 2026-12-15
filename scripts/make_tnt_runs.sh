@@ -11,8 +11,8 @@
 subsets="all_full:data/v9_revised_matrices_withHesslandona/matrix_complete_updated.tnt:Waptia_fieldensis
 all_notent:data/v9_revised_matrices_withHesslandona/matrix_notentative_updated.tnt:Waptia_fieldensis
 all_1foodgroove:data/v9_revised_matrices_withHesslandona/matrix_1foodgroove_updated.tnt:Waptia_fieldensis
-branch_full:data/v9_revised_matrices_withHesslandona/matrix_branch_updated.tnt:Hutchinsoniella_macracantha
-branch_notent:data/v9_revised_matrices_withHesslandona/matrix_notentativebranch_updated.tnt:Hutchinsoniella_macracantha"
+branch_full:data/v9_revised_matrices/matrix_branch_updated.tnt:Hutchinsoniella_macracantha
+branch_notent:data/v9_revised_matrices/matrix_notentativebranch_updated.tnt:Hutchinsoniella_macracantha"
 
 outdir="output/parsimony"
 mkdir -p scripts/tnt "$outdir"
