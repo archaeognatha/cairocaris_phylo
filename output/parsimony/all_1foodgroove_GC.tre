@@ -1,9 +1,0 @@
-#NEXUS
-
-begin trees ; 
-tree tagged_tree = [&U] 
-(Waptia_fieldensis /0,(Yicaris_dianensis /2,(Hutchinsoniella_macracantha /10,Pleomothra_apletocheles /19,Derocheilocaris_typicus /21,Labidocera_aestiva /16,Bredocaris_admirabilis /5,Skara_anulata /11,(Rehbachiella_kinnekullensis /0,(Cairocaris_triremis /1,(Lepidocaris_rhyniensis /7,((Branchinecta_brushii /0,Eubranchipus_grubii /1)97/5,((Castracollis_wilsonae /3,(Triops_cancriformis /1,Almatium_gusevi /3)82/5)37/1,(Lynceus_brachyurus /2,(Eulimnadia_texana /2,(Cyclestheria_hislopi /0,Daphnia_magna /1)57/3)26/1)83/2)66/6)15/2)16/2)96/7)39/6,((Pandalus_borealis /3,Hemisquilla_ensigera /3)98/11,(Nebalia_brucei /3,Nahecaris_stuertzi /0)38/1)62/13,(Vargula_hilgendorfi /5,Manawa_staceyi /3)93/10)18/4)100/0)/;
-tree tnt_1 = [&U] 
-(Waptia_fieldensis ,(Yicaris_dianensis ,(Hutchinsoniella_macracantha ,Pleomothra_apletocheles ,Derocheilocaris_typicus ,Labidocera_aestiva ,Bredocaris_admirabilis ,Skara_anulata ,(Rehbachiella_kinnekullensis ,(Cairocaris_triremis ,(Lepidocaris_rhyniensis ,((Branchinecta_brushii ,Eubranchipus_grubii ),((Castracollis_wilsonae ,(Triops_cancriformis ,Almatium_gusevi )),(Lynceus_brachyurus ,(Eulimnadia_texana ,(Cyclestheria_hislopi ,Daphnia_magna )))))))),((Pandalus_borealis ,Hemisquilla_ensigera ),(Nebalia_brucei ,Nahecaris_stuertzi )),(Vargula_hilgendorfi ,Manawa_staceyi ))));
-
-end ; 
