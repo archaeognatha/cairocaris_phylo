@@ -279,7 +279,7 @@ for (f in files) {
   check_labels(tr0, tr, og, f)
 
   model <- if (grepl("/relaxed/", f)) "relaxed" else "simple"
-  name  <- sub("\\.tree$", paste0("_", ".pdf"), basename(f))
+  name  <- sub("\\.tree$", ".pdf", basename(f))
   if (grepl("pruned_", f)) name <- sub("\\.pdf$", "_pruned.pdf", name)
   draw_tree(tr, file.path("figures", "Bayesian", model, name), name, og,
             direction = direction, fmt = fmt_pp, min_label = min_pp,
