@@ -28,10 +28,10 @@ cycs = 60000
 
 # specify monitors and output file names:
 monitors = VectorMonitors()
-monitors.append( mnModel(filename="output/simple/mk_gamma" + extra + ".log", printgen=10))
-monitors.append( mnFile(filename="output/simple/mk_gamma" + extra + ".trees", printgen=10, phylogeny))
+monitors.append( mnModel(filename="output/simple/mk_gamma_simple" + extra + ".log", printgen=10))
+monitors.append( mnFile(filename="output/simple/mk_gamma_simple" + extra + ".trees", printgen=10, phylogeny))
 monitors.append( mnScreen(printgen=100))
-monitors.append( mnStochasticVariable(filename="output/simple/mk_gamma" + extra + "_posterior.var",printgen=10) ) #for simulating datasets with model later
+monitors.append( mnStochasticVariable(filename="output/simple/mk_gamma_simple" + extra + "_posterior.var",printgen=10) ) #for simulating datasets with model later
 
 # create workspace variable defining our MCMC run
 mymcmc = mcmc(mymodel, monitors, moves, nruns=1, combine="none")
@@ -50,5 +50,5 @@ mymcmc.run(generations=cycs, checkpointInterval=5000, checkpointFile=checkpoint_
 tree_trace = readTreeTrace("output/simple/mk_gamma"+ extra + ".trees", burnin=0.25)
 
 # save majority-rule consensus trees for both runs:
-mapTree(trace=tree_trace, file="output/simple/mapTree" + extra + ".tree")
-mccTree(trace=tree_trace, file="output/simple/mccTree" + extra + ".tree")
+mapTree(trace=tree_trace, file="output/simple/mapTree_simple" + extra + ".tree")
+mccTree(trace=tree_trace, file="output/simple/mccTree_simple" + extra + ".tree")

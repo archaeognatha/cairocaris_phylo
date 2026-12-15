@@ -43,8 +43,8 @@ for label in $labels; do
     cat >> "$rev" <<EOF
 print("Pooled: ${pooled}")
 tt = readTreeTrace("${pooled}", burnin=0)
-mapTree(trace=tt, file="${dir}/mapTree_${version}_${label}_pooled.tree")
-mccTree(trace=tt, file="${dir}/mccTree_${version}_${label}_pooled.tree")
+mapTree(trace=tt, file="${dir}/mapTree_${model}_${version}_${label}_pooled.tree")
+mccTree(trace=tt, file="${dir}/mccTree_${model}_${version}_${label}_pooled.tree")
 EOF
   done
 done
